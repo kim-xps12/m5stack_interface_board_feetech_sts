@@ -68,7 +68,7 @@
     "zone_display_mode": 0
   },
   "meta": {
-    "filename": "m5stack_interface_board_feetech_sts.kicad_prl",
+    "filename": "m5stack_board_feetech_sts_rs3485.kicad_prl",
     "version": 3
   },
   "project": {
